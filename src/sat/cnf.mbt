@@ -9,10 +9,11 @@ fn clause_contains(literals : Array[Literal], literal : Literal) -> Bool {
 }
 
 ///|
+#derive(Eq)
 pub struct Clause {
   priv literals : Array[Literal]
   priv tautology : Bool
-} derive(Eq)
+}
 
 ///|
 #deprecated

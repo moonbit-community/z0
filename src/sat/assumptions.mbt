@@ -1,7 +1,8 @@
 ///|
+#derive(Eq)
 pub(all) struct AssumptionCore {
   literals : Array[Literal]
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -19,11 +20,12 @@ pub fn AssumptionCore::literals(self : AssumptionCore) -> Array[Literal] {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum AssumptionCheckResult {
   AssumptionSat(SatCoreModel)
   AssumptionUnsat(AssumptionCore)
   AssumptionUnknown(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated

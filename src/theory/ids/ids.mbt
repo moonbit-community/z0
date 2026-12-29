@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub struct TheoryId {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated
@@ -44,9 +45,10 @@ pub impl Show for TheoryId with fn output(self, logger) {
 pub extend TheoryId with Show::{to_string, output}
 
 ///|
+#derive(Eq, Compare, Hash)
 pub struct TheoryVar {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated

@@ -1,5 +1,6 @@
 ///|
-pub(all) struct Line(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct Line(Int32)
 
 ///|
 #deprecated
@@ -27,7 +28,8 @@ pub fn Line::to_int(self : Line) -> Int32 {
 }
 
 ///|
-pub(all) struct Column(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct Column(Int32)
 
 ///|
 #deprecated
@@ -55,7 +57,8 @@ pub fn Column::to_int(self : Column) -> Int32 {
 }
 
 ///|
-pub(all) struct ByteOffset(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct ByteOffset(Int32)
 
 ///|
 #deprecated
@@ -83,11 +86,12 @@ pub fn ByteOffset::to_int(self : ByteOffset) -> Int32 {
 }
 
 ///|
+#derive(Eq)
 pub(all) struct SourcePos {
   line : Line
   column : Column
   offset : ByteOffset
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -123,10 +127,11 @@ pub fn SourcePos::offset(self : SourcePos) -> Int32 {
 }
 
 ///|
+#derive(Eq)
 pub(all) struct SourceSpan {
   start : SourcePos
   end : SourcePos
-} derive(Eq)
+}
 
 ///|
 #deprecated

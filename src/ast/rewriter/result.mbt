@@ -1,10 +1,11 @@
 ///|
+#derive(Eq)
 pub(all) struct RewriteResult {
   result : @util.ExprId
   proof : String?
   dependency : String?
   unsupported : @util.ReasonUnknown?
-} derive(Eq)
+}
 
 ///|
 #deprecated

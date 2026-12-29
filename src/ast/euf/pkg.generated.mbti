@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/ast/euf"
 
 import {
@@ -24,10 +24,11 @@ pub fn EufSolver::pop_scope(Self, Int32) -> Unit raise @solver_error.SolverError
 pub fn EufSolver::push_scope(Self) -> Unit
 pub fn EufSolver::same_class(Self, @util.ExprId, @util.ExprId) -> Bool raise @type_error.TypeError
 
+#derive(Eq)
 pub(all) enum EufStatus {
   EufSat
   EufUnsat
-} derive(Eq)
+}
 
 // Type aliases
 

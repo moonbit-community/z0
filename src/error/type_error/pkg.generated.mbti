@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/error/type_error"
 
 import {
@@ -8,9 +8,10 @@ import {
 // Values
 
 // Errors
+#derive(Eq)
 pub(all) suberror TypeError {
   TypeError(String, @source.SourceSpan?)
-} derive(Eq)
+}
 pub fn TypeError::format(Self) -> String
 pub fn TypeError::prefix(Self) -> String
 pub impl Show for TypeError

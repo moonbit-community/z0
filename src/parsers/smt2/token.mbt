@@ -1,11 +1,12 @@
 ///|
+#derive(Eq)
 pub(all) enum TokenKind {
   LParen
   RParen
   Symbol(String)
   StringToken(String)
   Eof
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -13,10 +14,11 @@ pub(all) enum TokenKind {
 pub extend TokenKind with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) struct Token {
   kind : TokenKind
   span : @source.SourceSpan
-} derive(Eq)
+}
 
 ///|
 #deprecated

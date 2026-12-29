@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum TheoryInternalizeResult {
   TheoryHandled(TheoryTermRef)
   TheoryNotOwned
   TheoryUnsupported(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -11,10 +12,11 @@ pub(all) enum TheoryInternalizeResult {
 pub extend TheoryInternalizeResult with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) enum TheoryPropagateResult {
   TheoryPropagateDone
   TheoryPropagateGiveUp(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -22,11 +24,12 @@ pub(all) enum TheoryPropagateResult {
 pub extend TheoryPropagateResult with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) enum TheoryCheckResult {
   TheoryCheckContinue
   TheoryCheckDone
   TheoryCheckGiveUp(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 ///|
 #deprecated

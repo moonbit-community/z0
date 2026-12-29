@@ -1,4 +1,5 @@
 ///|
+#derive(Eq)
 pub(all) struct SatCoreSnapshot {
   vars : Int32
   root_clauses : Int32
@@ -8,7 +9,7 @@ pub(all) struct SatCoreSnapshot {
   propagations : Int32
   activity_text : String
   phase_text : String
-} derive(Eq)
+}
 
 ///|
 #deprecated

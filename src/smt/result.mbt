@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum SolverResult {
   Sat
   Unsat
   Unknown(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -11,10 +12,11 @@ pub(all) enum SolverResult {
 pub extend SolverResult with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub struct SmtUnsatCoreEntry {
   priv expr : @util.ExprId
   priv name : String?
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -48,11 +50,12 @@ pub fn SmtUnsatCoreEntry::to_text(self : SmtUnsatCoreEntry) -> String {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum SolverAssumptionResult {
   AssumptionSat
   AssumptionUnsat(Array[@util.ExprId], Array[SmtUnsatCoreEntry])
   AssumptionUnknown(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated

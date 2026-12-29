@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub struct ExtConstraintId {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated
@@ -39,9 +40,10 @@ pub impl Show for ExtConstraintId with fn output(self, logger) {
 pub extend ExtConstraintId with Show::{to_string, output}
 
 ///|
+#derive(Eq, Compare, Hash)
 pub struct ExtJustificationId {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated
@@ -85,10 +87,11 @@ pub impl Show for ExtJustificationId with fn output(self, logger) {
 pub extend ExtJustificationId with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub(all) enum WatchAction {
   KeepWatch
   DropWatch
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -96,12 +99,13 @@ pub(all) enum WatchAction {
 pub extend WatchAction with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) enum ExtensionAction {
   ExtensionNoAction
   ExtensionAssign(Literal, ExtJustificationId)
   ExtensionConflict(ExtJustificationId)
   ExtensionUnknown(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -109,9 +113,10 @@ pub(all) enum ExtensionAction {
 pub extend ExtensionAction with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub struct SatAssignmentView {
   priv assignments : Array[Bool?]
-} derive(Eq)
+}
 
 ///|
 #deprecated

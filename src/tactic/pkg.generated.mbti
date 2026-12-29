@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/tactic"
 
 import {
@@ -49,12 +49,13 @@ pub fn Goal::set_requires_unsat_core(Self, Bool) -> Unit
 pub fn Goal::size(Self) -> Int32
 pub fn Goal::unsat_preserved(Self) -> Bool
 
+#derive(Eq)
 pub(all) enum GoalPrecision {
   Precise
   Under
   Over
   UnderOver
-} derive(Eq)
+}
 pub fn GoalPrecision::to_text(Self) -> String
 
 pub struct Tactic {

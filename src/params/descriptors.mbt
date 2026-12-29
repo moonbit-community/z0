@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum ParamKind {
   BoolParam
   IntParam
   StringParam
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -20,11 +21,12 @@ fn ParamKind::to_text(self : ParamKind) -> String {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum ParamValue {
   BoolValue(Bool)
   IntValue(Int32)
   StringValue(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -32,12 +34,13 @@ pub(all) enum ParamValue {
 pub extend ParamValue with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) enum ParamLifecycle {
   SetupOnly
   PreAssertion
   PerCheck
   Dynamic
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -75,12 +78,13 @@ fn ParamLifecycle::to_text(self : ParamLifecycle) -> String {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum ParamSetStage {
   SetupStage
   PreAssertionStage
   PostAssertionStage
   PerCheckStage
-} derive(Eq)
+}
 
 ///|
 #deprecated

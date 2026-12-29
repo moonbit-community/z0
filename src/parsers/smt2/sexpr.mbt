@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum SExpr {
   Atom(String, @source.SourceSpan)
   StringLit(String, @source.SourceSpan)
   List(Array[SExpr], @source.SourceSpan)
-} derive(Eq)
+}
 
 ///|
 #deprecated

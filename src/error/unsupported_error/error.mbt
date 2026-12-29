@@ -1,7 +1,8 @@
 ///|
+#derive(Eq)
 pub(all) suberror UnsupportedError {
   UnsupportedError(String, @source.SourceSpan?)
-} derive(Eq)
+}
 
 ///|
 #deprecated

@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub struct TheoryTermRef {
   priv owner : @ids.TheoryId
   priv value : Int32
   priv scope_generation : Int32
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -53,11 +54,12 @@ pub impl Show for TheoryTermRef with fn output(self, logger) {
 pub extend TheoryTermRef with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub struct EqFact {
   priv owner : @ids.TheoryId
   priv value : Int32
   priv scope_generation : Int32
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -104,11 +106,12 @@ pub impl Show for EqFact with fn output(self, logger) {
 pub extend EqFact with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub struct DiseqFact {
   priv owner : @ids.TheoryId
   priv value : Int32
   priv scope_generation : Int32
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -155,11 +158,12 @@ pub impl Show for DiseqFact with fn output(self, logger) {
 pub extend DiseqFact with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub struct AntecedentId {
   priv owner : @ids.TheoryId
   priv value : Int32
   priv scope_generation : Int32
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -204,11 +208,12 @@ pub impl Show for AntecedentId with fn output(self, logger) {
 pub extend AntecedentId with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub struct ProofHintId {
   priv owner : @ids.TheoryId
   priv value : Int32
   priv scope_generation : Int32
-} derive(Eq)
+}
 
 ///|
 #deprecated

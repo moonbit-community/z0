@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/egraph"
 
 import {
@@ -66,9 +66,10 @@ pub fn EnodeExpr::enode(Self) -> EnodeId
 pub fn EnodeExpr::expr(Self) -> @util.ExprId
 pub fn EnodeExpr::new(EnodeId, @util.ExprId) -> Self
 
+#derive(Compare, Eq, Hash)
 pub struct EnodeId {
   // private fields
-} derive(Compare, Eq, Hash)
+}
 pub fn EnodeId::new(Int32) -> Self
 pub fn EnodeId::to_int(Self) -> Int32
 pub impl Show for EnodeId
@@ -87,9 +88,10 @@ pub fn EnodeTheoryVarAttachment::new(@ids.TheoryId, @ids.TheoryVar) -> Self
 pub fn EnodeTheoryVarAttachment::theory_id(Self) -> @ids.TheoryId
 pub fn EnodeTheoryVarAttachment::theory_var(Self) -> @ids.TheoryVar
 
+#derive(Compare, Eq, Hash)
 pub struct JustificationId {
   // private fields
-} derive(Compare, Eq, Hash)
+}
 pub fn JustificationId::new(Int32) -> Self
 pub fn JustificationId::to_int(Self) -> Int32
 pub impl Show for JustificationId

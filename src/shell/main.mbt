@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum ShellAction {
   ShowHelp
   RunFile(String)
   RejectArgs
-} derive(Eq)
+}
 
 ///|
 pub impl Show for ShellAction with fn output(self, logger) {
@@ -120,7 +121,7 @@ fn print_shell_result(result : ShellResult) -> Unit {
 }
 
 ///|
-async fn main {
+fn main {
   let result = run_action(parse_args(user_args()))
   print_shell_result(result)
   if result.exit_code != 0 {

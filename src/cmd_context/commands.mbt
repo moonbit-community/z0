@@ -1,8 +1,9 @@
 ///|
+#derive(Eq)
 pub struct ModelQueryTerm {
   priv display : String
   priv expr : @util.ExprId
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -28,6 +29,7 @@ pub fn ModelQueryTerm::expr(self : ModelQueryTerm) -> @util.ExprId {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum Command {
   SetLogic(String)
   SetOption(String, String)
@@ -54,7 +56,7 @@ pub(all) enum Command {
   GetInfo(String)
   Echo(String)
   Exit
-} derive(Eq)
+}
 
 ///|
 #deprecated

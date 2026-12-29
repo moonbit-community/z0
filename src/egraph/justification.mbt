@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub struct JustificationId {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated

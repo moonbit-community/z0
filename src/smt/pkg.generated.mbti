@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/smt"
 
 import {
@@ -21,7 +21,8 @@ pub fn setup_selected_names(TheoryRegistry, SmtSetupMode) -> String
 // Errors
 
 // Types and methods
-type EGraphAssertionRoute derive(Eq)
+#derive(Eq)
+type EGraphAssertionRoute
 
 pub struct EGraphDispatchState {
   // private fields
@@ -33,7 +34,8 @@ pub fn EGraphDispatchState::new() -> Self
 pub fn EGraphDispatchState::pop(Self, Int32) -> Unit
 pub fn EGraphDispatchState::push(Self) -> Unit
 
-type EGraphEufCheckResult derive(Eq)
+#derive(Eq)
+type EGraphEufCheckResult
 
 pub struct SmtContext {
   // private fields
@@ -107,18 +109,20 @@ pub fn SmtLiteral::negate(Self) -> Self
 pub fn SmtLiteral::new(@sat.Literal) -> Self
 pub fn SmtLiteral::to_text(Self) -> String
 
+#derive(Eq)
 pub(all) enum SmtSetupMode {
   CFG_BASIC
   CFG_LOGIC(String)
   CFG_AUTO
-} derive(Eq)
+}
 pub fn SmtSetupMode::auto() -> Self
 pub fn SmtSetupMode::basic() -> Self
 pub fn SmtSetupMode::logic(String) -> Self
 
+#derive(Eq)
 pub struct SmtUnsatCoreEntry {
   // private fields
-} derive(Eq)
+}
 pub fn SmtUnsatCoreEntry::expr(Self) -> @util.ExprId
 pub fn SmtUnsatCoreEntry::name(Self) -> String?
 pub fn SmtUnsatCoreEntry::new(@util.ExprId, String?) -> Self
@@ -144,17 +148,19 @@ pub fn Solver::push(Self, Int32) -> Unit raise @solver_error.SolverError
 pub fn Solver::registered_theory_count(Self) -> Int32
 pub fn Solver::setup_theories(Self, TheoryRegistry, SmtSetupMode, @params.Params) -> Unit
 
+#derive(Eq)
 pub(all) enum SolverAssumptionResult {
   AssumptionSat
   AssumptionUnsat(Array[@util.ExprId], Array[SmtUnsatCoreEntry])
   AssumptionUnknown(String)
-} derive(Eq)
+}
 
+#derive(Eq)
 pub(all) enum SolverResult {
   Sat
   Unsat
   Unknown(String)
-} derive(Eq)
+}
 
 pub struct TheoryRegistry {
   // private fields

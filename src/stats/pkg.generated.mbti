@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/stats"
 
 import {
@@ -10,7 +10,8 @@ import {
 // Errors
 
 // Types and methods
-type StatKind derive(Eq)
+#derive(Eq)
+type StatKind
 
 pub struct StatManifest {
   // private fields
@@ -22,17 +23,19 @@ pub fn StatManifest::kind_text(Self, String) -> String
 pub fn StatManifest::new() -> Self
 pub fn StatManifest::owner(Self, String) -> String
 
+#derive(Eq)
 pub(all) enum StatMergePolicy {
   Sum
   Latest
-} derive(Eq)
+}
 pub fn StatMergePolicy::latest() -> Self
 pub fn StatMergePolicy::sum() -> Self
 
+#derive(Eq)
 pub(all) enum StatValue {
   Counter(Int32)
   TimerMs(Double)
-} derive(Eq)
+}
 
 pub struct Statistics {
   // private fields

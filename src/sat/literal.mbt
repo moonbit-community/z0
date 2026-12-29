@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub struct BoolVar {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated
@@ -39,10 +40,11 @@ pub impl Show for BoolVar with fn output(self, logger) {
 pub extend BoolVar with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub struct Literal {
   priv bool_var : BoolVar
   priv positive : Bool
-} derive(Eq)
+}
 
 ///|
 #deprecated

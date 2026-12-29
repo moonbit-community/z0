@@ -1,7 +1,8 @@
 ///|
+#derive(Eq)
 pub struct SatCoreModel {
   priv assignments : Array[Bool?]
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -17,11 +18,12 @@ pub fn SatCoreModel::value(self : SatCoreModel, bool_var : BoolVar) -> Bool? {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum SatCoreResult {
   SatCoreSat(SatCoreModel)
   SatCoreUnsat
   SatCoreUnknown(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated

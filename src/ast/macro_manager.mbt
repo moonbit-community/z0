@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) struct MacroExpansion {
   result : @util.ExprId
   proof : String?
   dependency : String?
-} derive(Eq)
+}
 
 ///|
 #deprecated

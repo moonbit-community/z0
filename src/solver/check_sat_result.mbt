@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum CheckSatResult {
   CheckSat
   CheckUnsat
   CheckUnknown(@util.ReasonUnknown, Bool)
-} derive(Eq)
+}
 
 ///|
 #deprecated

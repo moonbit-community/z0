@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 enum EGraphAssertionRoute {
   EGraphAssertBool
   EGraphAssertEuf
   EGraphAssertUnsupported(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -11,11 +12,12 @@ enum EGraphAssertionRoute {
 pub extend EGraphAssertionRoute with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 enum EGraphEufCheckResult {
   EGraphEufConsistent
   EGraphEufConflict
   EGraphEufUnknown(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 ///|
 #deprecated
