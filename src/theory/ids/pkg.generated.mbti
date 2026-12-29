@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/theory/ids"
 
 // Values
@@ -6,17 +6,19 @@ package "moonbit-community/z0/src/theory/ids"
 // Errors
 
 // Types and methods
+#derive(Compare, Eq, Hash)
 pub struct TheoryId {
   // private fields
-} derive(Compare, Eq, Hash)
+}
 pub fn TheoryId::new(Int32) -> Self
 pub fn TheoryId::null() -> Self
 pub fn TheoryId::to_int(Self) -> Int32
 pub impl Show for TheoryId
 
+#derive(Compare, Eq, Hash)
 pub struct TheoryVar {
   // private fields
-} derive(Compare, Eq, Hash)
+}
 pub fn TheoryVar::new(Int32) -> Self
 pub fn TheoryVar::null() -> Self
 pub fn TheoryVar::to_int(Self) -> Int32

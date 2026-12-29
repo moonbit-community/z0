@@ -1,11 +1,12 @@
 ///|
+#derive(Eq)
 pub(all) struct FuncDecl {
   id : @util.FuncDeclId
   name : String
   domain : Array[@util.SortId]
   range : @util.SortId
   family : FamilyId
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -13,10 +14,11 @@ pub(all) struct FuncDecl {
 pub extend FuncDecl with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) struct BoolMacro {
   name : String
   expr : @util.ExprId
-} derive(Eq)
+}
 
 ///|
 #deprecated

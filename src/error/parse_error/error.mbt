@@ -1,7 +1,8 @@
 ///|
+#derive(Eq)
 pub(all) suberror ParseError {
   ParseError(String, @source.SourceSpan?)
-} derive(Eq)
+}
 
 ///|
 #deprecated

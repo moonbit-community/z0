@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/shell"
 
 // Values
@@ -17,11 +17,12 @@ pub fn usage() -> String
 // Errors
 
 // Types and methods
+#derive(Eq)
 pub(all) enum ShellAction {
   ShowHelp
   RunFile(String)
   RejectArgs
-} derive(Eq)
+}
 pub impl Show for ShellAction
 
 // Type aliases

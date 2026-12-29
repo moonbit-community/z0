@@ -1,10 +1,11 @@
 ///|
+#derive(Eq)
 pub(all) enum GoalPrecision {
   Precise
   Under
   Over
   UnderOver
-} derive(Eq)
+}
 
 ///|
 #deprecated

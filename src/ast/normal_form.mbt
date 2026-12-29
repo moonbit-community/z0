@@ -1,8 +1,9 @@
 ///|
+#derive(Eq)
 pub(all) struct DefinedName {
   name : String
   expr : @util.ExprId
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -55,13 +56,14 @@ pub fn DefinedNames::pop(
 }
 
 ///|
+#derive(Eq)
 pub(all) struct NnfResult {
   result : @util.ExprId
   new_defs : Array[DefinedName]
   new_def_proofs : Array[String]
   result_proof : String?
   aux_decl_visibility : String
-} derive(Eq)
+}
 
 ///|
 #deprecated

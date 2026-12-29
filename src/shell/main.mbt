@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum ShellAction {
   ShowHelp
   RunFile(String)
   RejectArgs
-} derive(Eq)
+}
 
 ///|
 pub impl Show for ShellAction with fn output(self, logger) {

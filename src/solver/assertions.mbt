@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub struct TrackedAssertionId {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated

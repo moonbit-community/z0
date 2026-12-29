@@ -7,11 +7,12 @@ priv struct ArithLiteVarState {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum ArithLiteResult {
   ArithLiteSat
   ArithLiteUnsat(String)
   ArithLiteUnsupported(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 ///|
 #deprecated

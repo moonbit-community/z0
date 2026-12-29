@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/theory/core"
 
 import {
@@ -15,18 +15,20 @@ import {
 // Errors
 
 // Types and methods
+#derive(Eq)
 pub struct AntecedentId {
   // private fields
-} derive(Eq)
+}
 pub fn AntecedentId::is_valid_at(Self, Int32) -> Bool
 pub fn AntecedentId::new(@ids.TheoryId, Int32, scope_generation~ : Int32) -> Self
 pub fn AntecedentId::owner(Self) -> @ids.TheoryId
 pub fn AntecedentId::to_int(Self) -> Int32
 pub impl Show for AntecedentId
 
+#derive(Eq)
 pub struct DiseqFact {
   // private fields
-} derive(Eq)
+}
 pub fn DiseqFact::is_valid_at(Self, Int32) -> Bool
 pub fn DiseqFact::new(@ids.TheoryId, Int32, scope_generation~ : Int32) -> Self
 pub fn DiseqFact::owner(Self) -> @ids.TheoryId
@@ -34,9 +36,10 @@ pub fn DiseqFact::scope_generation(Self) -> Int32
 pub fn DiseqFact::to_int(Self) -> Int32
 pub impl Show for DiseqFact
 
+#derive(Eq)
 pub struct EqFact {
   // private fields
-} derive(Eq)
+}
 pub fn EqFact::is_valid_at(Self, Int32) -> Bool
 pub fn EqFact::new(@ids.TheoryId, Int32, scope_generation~ : Int32) -> Self
 pub fn EqFact::owner(Self) -> @ids.TheoryId
@@ -51,9 +54,10 @@ pub fn ModelValidationView::empty() -> Self
 pub fn ModelValidationView::eval_text(Self, @util.ExprId, completion~ : Bool) -> String?
 pub fn ModelValidationView::new(eval_text~ : (@util.ExprId, Bool) -> String?) -> Self
 
+#derive(Eq)
 pub struct ProofHintId {
   // private fields
-} derive(Eq)
+}
 pub fn ProofHintId::is_valid_at(Self, Int32) -> Bool
 pub fn ProofHintId::new(@ids.TheoryId, Int32, scope_generation~ : Int32) -> Self
 pub fn ProofHintId::owner(Self) -> @ids.TheoryId
@@ -91,11 +95,12 @@ pub struct TheoryAssertedLiteral {
 pub fn TheoryAssertedLiteral::literal(Self) -> @sat.Literal
 pub fn TheoryAssertedLiteral::new(@sat.Literal) -> Self
 
+#derive(Eq)
 pub(all) enum TheoryCheckResult {
   TheoryCheckContinue
   TheoryCheckDone
   TheoryCheckGiveUp(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 pub struct TheoryContextView {
   // private fields
@@ -121,11 +126,12 @@ pub fn TheoryFactoryDescriptor::matches_logic(Self, String) -> Bool
 pub fn TheoryFactoryDescriptor::name(Self) -> String
 pub fn TheoryFactoryDescriptor::new(id~ : @ids.TheoryId, name~ : String, families~ : Array[@ast.FamilyId], logics~ : Array[String], auto_config~ : Bool) -> Self
 
+#derive(Eq)
 pub(all) enum TheoryInternalizeResult {
   TheoryHandled(TheoryTermRef)
   TheoryNotOwned
   TheoryUnsupported(@util.ReasonUnknown)
-} derive(Eq)
+}
 
 pub struct TheoryPlugin {
   // private fields
@@ -200,14 +206,16 @@ pub fn TheoryPlugin::updt_params(Self, @params.Params) -> @util.Availability[Uni
 pub fn TheoryPlugin::validate_model(Self, TheoryContextView, TheoryActions, ModelValidationView) -> @util.Availability[Unit]
 pub fn TheoryPlugin::validate_unsat_core(Self, TheoryContextView, TheoryActions) -> @util.Availability[Unit]
 
+#derive(Eq)
 pub(all) enum TheoryPropagateResult {
   TheoryPropagateDone
   TheoryPropagateGiveUp(@util.ReasonUnknown)
-} derive(Eq)
+}
 
+#derive(Eq)
 pub struct TheoryTermRef {
   // private fields
-} derive(Eq)
+}
 pub fn TheoryTermRef::is_valid_at(Self, Int32) -> Bool
 pub fn TheoryTermRef::new(@ids.TheoryId, Int32, scope_generation~ : Int32) -> Self
 pub fn TheoryTermRef::owner(Self) -> @ids.TheoryId

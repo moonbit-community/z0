@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/parsers/smt2"
 
 import {
@@ -31,11 +31,12 @@ pub(all) enum ParseNext {
   End(SExprCursor)
 }
 
+#derive(Eq)
 pub(all) enum SExpr {
   Atom(String, @source.SourceSpan)
   StringLit(String, @source.SourceSpan)
   List(Array[SExpr], @source.SourceSpan)
-} derive(Eq)
+}
 pub fn SExpr::repr(Self) -> String
 pub fn SExpr::span(Self) -> @source.SourceSpan
 pub impl Show for SExpr
@@ -61,23 +62,25 @@ pub fn Smt2RunResult::exit_code(Self) -> Int32
 pub fn Smt2RunResult::output(Self) -> String
 pub fn Smt2RunResult::stderr(Self) -> String
 
+#derive(Eq)
 pub(all) struct Token {
   kind : TokenKind
   span : @source.SourceSpan
-} derive(Eq)
+}
 pub fn Token::eof(@source.SourceSpan) -> Self
 pub fn Token::lparen(@source.SourceSpan) -> Self
 pub fn Token::rparen(@source.SourceSpan) -> Self
 pub fn Token::string_lit(String, @source.SourceSpan) -> Self
 pub fn Token::symbol(String, @source.SourceSpan) -> Self
 
+#derive(Eq)
 pub(all) enum TokenKind {
   LParen
   RParen
   Symbol(String)
   StringToken(String)
   Eof
-} derive(Eq)
+}
 
 // Type aliases
 

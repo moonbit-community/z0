@@ -1,5 +1,6 @@
 ///|
-pub(all) struct SortId(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct SortId(Int32)
 
 ///|
 #deprecated
@@ -37,7 +38,8 @@ pub impl Show for SortId with fn output(self, logger) {
 pub extend SortId with Show::{to_string, output}
 
 ///|
-pub(all) struct FuncDeclId(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct FuncDeclId(Int32)
 
 ///|
 #deprecated
@@ -75,7 +77,8 @@ pub impl Show for FuncDeclId with fn output(self, logger) {
 pub extend FuncDeclId with Show::{to_string, output}
 
 ///|
-pub(all) struct ExprId(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct ExprId(Int32)
 
 ///|
 #deprecated
@@ -113,7 +116,8 @@ pub impl Show for ExprId with fn output(self, logger) {
 pub extend ExprId with Show::{to_string, output}
 
 ///|
-pub(all) struct SatVar(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct SatVar(Int32)
 
 ///|
 #deprecated
@@ -151,7 +155,8 @@ pub impl Show for SatVar with fn output(self, logger) {
 pub extend SatVar with Show::{to_string, output}
 
 ///|
-pub(all) struct ScopeLevel(Int32) derive(Eq, Compare, Hash)
+#derive(Eq, Compare, Hash)
+pub(all) struct ScopeLevel(Int32)
 
 ///|
 #deprecated

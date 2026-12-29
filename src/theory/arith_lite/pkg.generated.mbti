@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/theory/arith_lite"
 
 import {
@@ -29,11 +29,12 @@ pub fn ArithLiteProblem::check(Self) -> ArithLiteResult
 pub fn ArithLiteProblem::new() -> Self
 pub fn ArithLiteProblem::reject_fragment(Self, String) -> Unit
 
+#derive(Eq)
 pub(all) enum ArithLiteResult {
   ArithLiteSat
   ArithLiteUnsat(String)
   ArithLiteUnsupported(@util.ReasonUnknown)
-} derive(Eq)
+}
 pub fn ArithLiteResult::to_text(Self) -> String
 
 // Type aliases

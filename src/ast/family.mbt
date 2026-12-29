@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub struct FamilyId {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated
@@ -39,6 +40,7 @@ pub impl Show for FamilyId with fn output(self, logger) {
 pub extend FamilyId with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub(all) enum DeclPluginHook {
   PluginClone
   PluginInherit
@@ -51,7 +53,7 @@ pub(all) enum DeclPluginHook {
   GetSomeValue
   IsConsideredUninterpreted
   Translate
-} derive(Eq)
+}
 
 ///|
 #deprecated

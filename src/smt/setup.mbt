@@ -1,9 +1,10 @@
 ///|
+#derive(Eq)
 pub(all) enum SmtSetupMode {
   CFG_BASIC
   CFG_LOGIC(String)
   CFG_AUTO
-} derive(Eq)
+}
 
 ///|
 #deprecated

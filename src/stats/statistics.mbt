@@ -1,8 +1,9 @@
 ///|
+#derive(Eq)
 pub(all) enum StatValue {
   Counter(Int32)
   TimerMs(Double)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -10,10 +11,11 @@ pub(all) enum StatValue {
 pub extend StatValue with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) enum StatMergePolicy {
   Sum
   Latest
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -31,10 +33,11 @@ pub fn StatMergePolicy::latest() -> StatMergePolicy {
 }
 
 ///|
+#derive(Eq)
 enum StatKind {
   CounterKind
   TimerMsKind
-} derive(Eq)
+}
 
 ///|
 #deprecated

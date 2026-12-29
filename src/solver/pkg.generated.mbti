@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/solver"
 
 import {
@@ -33,11 +33,12 @@ pub fn CheckSatAssumingResult::result(Self) -> CheckSatResult
 pub fn CheckSatAssumingResult::unsat_assumptions(Self) -> UnsatAssumptionSet
 pub fn CheckSatAssumingResult::unsat_core(Self) -> UnsatCore
 
+#derive(Eq)
 pub(all) enum CheckSatResult {
   CheckSat
   CheckUnsat
   CheckUnknown(@util.ReasonUnknown, Bool)
-} derive(Eq)
+}
 pub fn CheckSatResult::reason_unknown(Self) -> @util.ReasonUnknown?
 pub fn CheckSatResult::result_kind(Self) -> @util.ResultKind
 pub fn CheckSatResult::sat() -> Self
@@ -112,9 +113,10 @@ pub fn StatisticsSnapshot::incomplete_reasons_text(Self) -> String
 pub fn StatisticsSnapshot::keys_text(Self) -> String
 pub fn StatisticsSnapshot::new(@stats.Statistics, Array[@util.ReasonUnknown]) -> Self
 
+#derive(Compare, Eq, Hash)
 pub struct TrackedAssertionId {
   // private fields
-} derive(Compare, Eq, Hash)
+}
 pub fn TrackedAssertionId::new(Int32) -> Self
 pub fn TrackedAssertionId::to_int(Self) -> Int32
 

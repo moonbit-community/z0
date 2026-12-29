@@ -1,7 +1,8 @@
 ///|
+#derive(Eq)
 pub(all) suberror SolverError {
   SolverError(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated

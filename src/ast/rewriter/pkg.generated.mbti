@@ -1,4 +1,4 @@
-// Generated using `moon info`, DON'T EDIT IT
+// Generated file, DON'T EDIT IT
 package "moonbit-community/z0/src/ast/rewriter"
 
 import {
@@ -17,12 +17,13 @@ pub fn rewrite_bool_result(@ast.AstManager, @util.ExprId) -> RewriteResult raise
 // Errors
 
 // Types and methods
+#derive(Eq)
 pub(all) struct RewriteResult {
   result : @util.ExprId
   proof : String?
   dependency : String?
   unsupported : @util.ReasonUnknown?
-} derive(Eq)
+}
 pub fn RewriteResult::dependency_text(Self) -> String
 pub fn RewriteResult::proof_text(Self) -> String
 pub fn RewriteResult::result(Self) -> @util.ExprId

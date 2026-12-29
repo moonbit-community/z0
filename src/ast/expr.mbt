@@ -1,10 +1,11 @@
 ///|
+#derive(Eq)
 pub(all) enum ArithCompareOp {
   Lt
   Le
   Gt
   Ge
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -22,6 +23,7 @@ pub fn ArithCompareOp::symbol(self : ArithCompareOp) -> String {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum ExprKind {
   BoolValue(Bool)
   IntValue(Int32)
@@ -35,7 +37,7 @@ pub(all) enum ExprKind {
   Eq(@util.ExprId, @util.ExprId)
   Distinct(Array[@util.ExprId])
   ArithCompare(ArithCompareOp, @util.ExprId, @util.ExprId)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -43,11 +45,12 @@ pub(all) enum ExprKind {
 pub extend ExprKind with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub(all) struct Expr {
   id : @util.ExprId
   kind : ExprKind
   sort : @util.SortId
-} derive(Eq)
+}
 
 ///|
 #deprecated

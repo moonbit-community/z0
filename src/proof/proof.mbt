@@ -1,7 +1,8 @@
 ///|
+#derive(Eq)
 pub struct ProofKind {
   priv name : String
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -90,10 +91,11 @@ pub fn ProofHandle::view(self : ProofHandle) -> @util.Availability[ProofRef] {
 }
 
 ///|
+#derive(Eq)
 pub struct ProofObject {
   priv root_text : String
   priv hints : Array[ProofHint]
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -127,10 +129,11 @@ pub fn ProofObject::hints(self : ProofObject) -> Array[ProofHint] {
 }
 
 ///|
+#derive(Eq)
 pub struct ProofHint {
   priv owner : String
   priv kind : String
-} derive(Eq)
+}
 
 ///|
 #deprecated

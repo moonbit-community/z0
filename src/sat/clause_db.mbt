@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub struct ClauseId {
   priv value : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 #deprecated
@@ -39,13 +40,14 @@ pub impl Show for ClauseId with fn output(self, logger) {
 pub extend ClauseId with Show::{to_string, output}
 
 ///|
+#derive(Eq)
 pub(all) enum ClauseStatus {
   Input
   Asserted
   Redundant
   Deleted
   Theory(String, Bool, String?)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -53,10 +55,11 @@ pub(all) enum ClauseStatus {
 pub extend ClauseStatus with Eq::{not_equal, equal}
 
 ///|
+#derive(Eq)
 pub struct ClauseTheoryProofHint {
   priv owner : String
   priv kind : String
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -142,11 +145,12 @@ priv struct ClauseRecord {
 }
 
 ///|
+#derive(Eq)
 pub(all) struct ClauseEvent {
   action : String
   clause_id : ClauseId
   status : ClauseStatus
-} derive(Eq)
+}
 
 ///|
 #deprecated

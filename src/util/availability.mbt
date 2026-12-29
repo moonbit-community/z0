@@ -1,10 +1,11 @@
 ///|
+#derive(Eq)
 pub(all) enum ResultKind {
   NoResult
   Sat
   Unsat
   Unknown(Bool)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -33,6 +34,7 @@ pub fn ResultKind::to_text(self : ResultKind) -> String {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum ReasonUnknown {
   Timeout
   Memout
@@ -49,7 +51,7 @@ pub(all) enum ReasonUnknown {
   ModelEvalFailed
   ModelValidationFailed
   Other(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -88,6 +90,7 @@ pub fn ReasonUnknown::to_text(self : ReasonUnknown) -> String {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum AvailabilityReason {
   Disabled(String)
   Unsupported(ReasonUnknown)
@@ -95,7 +98,7 @@ pub(all) enum AvailabilityReason {
   WrongResult(ResultKind, ResultKind)
   Stale
   UnknownReason(ReasonUnknown)
-} derive(Eq)
+}
 
 ///|
 #deprecated
@@ -139,10 +142,11 @@ pub fn AvailabilityReason::to_text(self : AvailabilityReason) -> String {
 }
 
 ///|
+#derive(Eq)
 pub(all) enum Availability[T] {
   Available(T)
   Unavailable(AvailabilityReason)
-} derive(Eq)
+}
 
 ///|
 #deprecated

@@ -1,7 +1,8 @@
 ///|
+#derive(Eq)
 pub(all) suberror IoError {
   IoError(String)
-} derive(Eq)
+}
 
 ///|
 #deprecated
