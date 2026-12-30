@@ -7,8 +7,8 @@ import {
   "moonbit-community/z0/src/solver",
   "moonbit-community/z0/src/stats",
   "moonbit-community/z0/src/util",
-  "moonbitlang/async",
-  "moonbitlang/async/fs",
+  "moonbitlang/core/async",
+  "moonbitlang/core/async/fs",
 } for "test"
 
 supported_targets = "+wasm+native"

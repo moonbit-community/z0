@@ -336,7 +336,7 @@ fn parse_z3_arch_manifest(text : String) -> Array[Z3ArchManifestEntry] {
 
 ///|
 async fn z3_arch_read_file(path : String) -> String {
-  @fs.read_file(path).text()
+  @fs.read_text(path)
 }
 
 ///|
