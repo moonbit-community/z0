@@ -64,7 +64,7 @@ pub fn run_interactive_input(input : String) -> String {
 
 ///|
 pub async fn read_input_file(path : String) -> String {
-  @fs.read_file(path).text() catch {
+  @fs.read_text(path) catch {
     err => raise @io_error.IoError(Show::to_string(err))
   }
 }
